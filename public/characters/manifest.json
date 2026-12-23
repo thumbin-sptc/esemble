@@ -1,0 +1,30 @@
+{
+  "format": "png",
+  "frame": {
+    "width": 384,
+    "height": 512,
+    "alpha": true
+  },
+  "sprites": {
+    "owner": {
+      "idle": "owner/idle.png",
+      "roll": "owner/roll.png",
+      "walk": "owner/walk.png",
+      "mission": "owner/mission.png",
+      "select": "owner/select.png",
+      "reset": "owner/reset.png",
+      "win": "owner/win.png",
+      "lose": "owner/lose.png"
+    },
+    "cat": {
+      "idle": "cat/idle.png",
+      "roll": "cat/roll.png",
+      "walk": "cat/walk.png",
+      "mission": "cat/mission.png",
+      "select": "cat/select.png",
+      "reset": "cat/reset.png",
+      "win": "cat/win.png",
+      "lose": "cat/lose.png"
+    }
+  }
+}
