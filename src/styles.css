@@ -747,10 +747,6 @@ textarea {
 .site-footer > span:first-child {
   font-weight: 800;
 }
-.site-footer > span:nth-child(2) {
-  margin-left: auto;
-  margin-right: 18px;
-}
 .modal {
   width: min(430px, calc(100% - 28px));
   padding: 0;
@@ -1616,12 +1612,6 @@ textarea {
     font-size: 8px;
     gap: 6px;
     margin-top: 19px;
-  }
-  .site-footer > span:nth-child(2) {
-    margin-right: 0;
-  }
-  .site-footer > span:last-child {
-    display: none;
   }
   .settings-panel {
     padding: 17px 12px;

@@ -321,9 +321,11 @@ export default function App() {
                   </button>
                 </div>
               )}
-              <p className="phase-status" role="status">
-                {g ? phaseText[g.phase] : '지안과 고냐니, 함께 출발해 볼까요?'}
-              </p>
+              {g && (
+                <p className="phase-status" role="status">
+                  {phaseText[g.phase]}
+                </p>
+              )}
               {g?.extra ? <p className="small-note">추가 굴림 {g.extra}회 남음</p> : null}
             </section>
             <section className="panel log-panel">
@@ -365,8 +367,6 @@ export default function App() {
       )}
       <footer className="site-footer">
         <span>에세머블</span>
-        <span>지안과 고냐니의 작은 모험</span>
-        <span>70칸, 우리만의 이야기</span>
       </footer>
       {tab === 'game' && g?.phase === 'WAITING_MISSION' && mission && (
         <Modal title={`MISSION · ${mission.number}번 칸`}>
