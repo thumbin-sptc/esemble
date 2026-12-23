@@ -63,13 +63,25 @@
 
 ## 제한과 미검증 항목
 
-- **GitHub 업로드·배포 진행 중:** 사용자의 요청에 따라 [thumbin-sptc/esemble](https://github.com/thumbin-sptc/esemble) 공개 저장소를 만들었습니다. `.github/workflows/deploy.yml`로 GitHub Actions 테스트와 Pages 배포를 진행하며, 원격 실행·배포 결과는 확인 후 추가로 기록합니다.
 - 실제 iPhone·iPad의 Safari와 터치·기기 회전, 별도 Google Chrome·Firefox는 미검증입니다. Windows의 Chromium·WebKit과 명시한 뷰포트에서 검증했습니다.
 - 효과음 코드는 구현했지만 사람의 청취에 의한 음량·음질 검증은 수행하지 않았습니다. 브라우저 자동 재생 정책에 따라 소리가 제한될 수 있습니다.
 - localStorage·JSON 백업 방식입니다. 계정, 기기 간 자동 동기화, 온라인 멀티플레이, GitHub 자동 저장은 포함하지 않습니다. 이들은 요청된 기본 버전의 필수 기능이 아닙니다.
 - 실행 취소는 최대 40개 행동, 미션 세트는 최대 200개입니다. 브라우저 저장 공간이 부족하면 자동 저장 실패를 안내하며 메모리의 현재 게임은 유지합니다. JSON으로 백업할 수 있습니다.
 - 미션 편집의 저장 단위는 ‘저장하기’ 버튼입니다. 저장 전 모달을 닫으면 편집 중인 변경은 폐기됩니다.
 - 로컬 서버를 종료하면 실행 링크는 더 이상 열리지 않습니다. README의 명령으로 다시 실행할 수 있습니다.
+
+## GitHub 공개 배포 검증
+
+사용자의 GitHub 업로드 요청에 따라 [thumbin-sptc/esemble](https://github.com/thumbin-sptc/esemble) 공개 저장소에 소스를 업로드하고 GitHub Pages를 활성화했습니다.
+
+- 공개 게임: [https://thumbin-sptc.github.io/esemble/](https://thumbin-sptc.github.io/esemble/)
+- [GitHub Actions 실행 결과](https://github.com/thumbin-sptc/esemble/actions/runs/51373382091): **build·deploy 모두 성공**.
+- Ubuntu GitHub Actions에서 단위 테스트 **57개**, Chromium·WebKit E2E **26개** 통과. E2E 실행 시간 41.9초.
+- 배포된 앱 코드 커밋: `48f059c4976d03688fc247505180178bc4ad2979`. 이후 배포 확인을 기록하는 문서 변경은 앱 코드를 변경하지 않습니다.
+- 공개 사이트를 독립된 Edge 브라우저에서 검증: HTTP 200, 70칸, ‘고냐니’ 표시명, 새 게임·주사위 이동·턴 전환, 캐릭터 이미지, 1440px·390px 배치, 가로 넘침 없음, JavaScript 오류 없음.
+- 검증 시각: 2026-12-24 00:52 KST. [자동 확인 결과](deployment-check.json), [공개 PC 화면](live-desktop.png), [공개 모바일 화면](live-mobile.png).
+
+로컬 서버를 종료해도 위 공개 게임 주소는 이용할 수 있습니다. 기존 로컬 브라우저의 미션은 공개 사이트로 자동 이전되지 않으므로 JSON으로 내보낸 뒤 공개 사이트에서 가져오세요.
 
 ## 구조·실행·미션 입력·배포 안내
 

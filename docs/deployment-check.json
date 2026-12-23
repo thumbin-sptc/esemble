@@ -1,0 +1,17 @@
+{
+  "url": "https://thumbin-sptc.github.io/esemble/",
+  "checkedAt": "2026-12-23T15:52:25.083Z",
+  "browser": "159.0.4402.55",
+  "status": "passed",
+  "checks": [
+    "HTTP 200",
+    "70 cells",
+    "Gonyani display name",
+    "new game and dice movement",
+    "turn transition",
+    "character assets",
+    "desktop and mobile layout",
+    "no horizontal overflow",
+    "no JavaScript errors"
+  ]
+}

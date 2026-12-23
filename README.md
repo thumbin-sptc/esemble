@@ -4,6 +4,8 @@
 
 소스 저장소: [thumbin-sptc/esemble](https://github.com/thumbin-sptc/esemble)
 
+게임 실행: [에세머블 플레이](https://thumbin-sptc.github.io/esemble/)
+
 ## 로컬 실행
 
 Node.js 22 이상과 npm을 설치한 뒤 이 폴더에서 실행하세요.
