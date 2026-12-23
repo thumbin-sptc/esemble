@@ -118,7 +118,6 @@ export default function App() {
           <div className="heart" aria-hidden="true" />
           <div>
             <h1>에세머블</h1>
-            <div className="sub">JIAN & CAT · A LITTLE ADVENTURE</div>
           </div>
         </div>
         <nav className="nav" aria-label="주 메뉴">

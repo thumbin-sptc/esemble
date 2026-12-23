@@ -164,14 +164,6 @@ textarea {
   margin: 0;
   font-weight: 900;
 }
-.brand .sub {
-  font-size: 9px;
-  font-family: monospace;
-  font-weight: 700;
-  letter-spacing: 1px;
-  margin-top: 8px;
-  color: var(--muted);
-}
 .heart {
   width: 31px;
   height: 31px;
@@ -1399,11 +1391,6 @@ textarea {
   }
   .brand h1 {
     font-size: 24px;
-  }
-  .brand .sub {
-    font-size: 7px;
-    margin-top: 5px;
-    letter-spacing: 0.7px;
   }
   .local-pill {
     display: none;
